@@ -45,7 +45,7 @@ const Contact = () => {
 
         </div>
         <div className="py-10 ">
-          Message <span className="text-amber-600 ">*</span>
+          Message<span className="text-amber-600 ">*</span>:
           <textarea name="Message" id="" required placeholder="Tell me something" className="border w-full h-56 rounded-lg px-4 py-2 bg-gray-900"></textarea>
         </div>
 

@@ -10,6 +10,7 @@ const Footer = () => {
             <h3 className="text-2xl font-bold text-purple-600 mb-4">BliteQood</h3>
             <p className="text-primary-foreground/80 mb-4">
               Crafting digital experiences through innovative mobile and web development.
+              Let's get it done
             </p>
             <div className="flex space-x-4">
               <a 
@@ -21,7 +22,7 @@ const Footer = () => {
                 Github
               </a>
               <a 
-                href="www.linkedin.com/in/bright-anning-3779a9262" 
+                href="https://www.linkedin.com/in/bright-anning-3779a9262/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-primary-foreground/80 cursor-pointer hover:text-purple-700 transition-all ease-in-out duration-300"
@@ -90,8 +91,8 @@ const Footer = () => {
         </div>
         
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center">
-          <p className="text-primary-foreground/80 flex items-center justify-center gap-2">
-            Made with <Heart size={16} className="text-red-400" /> by BliteQood
+          <p className="text-primary-foreground/80 flex items-center text-purple-700 justify-center gap-2">
+            BLITEQOOD
           </p>
         </div>
       </div>

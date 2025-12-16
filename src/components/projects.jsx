@@ -1,9 +1,10 @@
-import estate from "../assets/estate.png";
+import echecker from "../assets/echecker.png";
 import pdx from "../assets/pdx.png";
 import cc from "../assets/cc.png";
 import fpsa from "../assets/fpsa.png";
 import { motion } from "framer-motion";
 import fpss from "../assets/fpss.png";
+import fin from "../assets/fin.png";
 
 
 const Projects = () => {
@@ -43,12 +44,12 @@ const Projects = () => {
             githubUrl: "https://github.com/BliteAnning/skillshub_25"
         }*/
         {
-            title: "Real Estate Website",
-            description: "A modern real estate website showcasing properties and listings.",
-            img: estate,
-            liveUrl: "https://annings-real-estate.onrender.com/",
+            title: "E-Checker",
+            description: "Buy and receive your WASSCE and BECE checkers via SMS and email instantly",
+            img: echecker,
+            liveUrl: "https://echecker.net/",
             category: "Web",
-            githubUrl: "https://github.com/BliteAnning/Real-Estate-Web"
+            githubUrl: "/code"
         },
         {
             title: "XFPS - Admin",
@@ -65,6 +66,14 @@ const Projects = () => {
             liveUrl: "https://fps-3jgp.onrender.com/login",
             category: "Web and Mobile App",
             githubUrl: "https://github.com/kameyaw14/fps_student"
+        },
+        {
+            title: "Blite PocketPilot",
+            description: "Track your income and expenses with PocketPilit.",
+            img: fin,
+            liveUrl: "https://pocketpilot-siny.onrender.com",
+            category: "Web and Mobile App",
+            githubUrl: "/code"
         }
     ]
 

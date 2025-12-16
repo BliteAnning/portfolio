@@ -27,7 +27,7 @@ const Skills = () => {
       skills: [
         "Git", "Docker", "Firebase", "Vercel", "Netlify",
         "Figma", "Confluence","Postman",
-        "Jira", "Bitbucket", "Slack"
+        "Jira", "Bitbucket", "Slack", "Firebase", "Supabase"
       ]
     },
     {
