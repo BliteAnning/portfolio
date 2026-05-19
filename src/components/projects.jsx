@@ -5,6 +5,7 @@ import fpsa from "../assets/fpsa.png";
 import { motion } from "framer-motion";
 import fpss from "../assets/fpss.png";
 import fin from "../assets/fin.png";
+import reliable from "../assets/reliable.png"
 
 
 const Projects = () => {
@@ -55,7 +56,7 @@ const Projects = () => {
             title: "XFPS - Admin",
             description: "A web application to handle school fees payments in middle and primary schools.",
             img: fpsa,
-            liveUrl: "https://fps-admin.onrender.com/login",
+            liveUrl: "https://fps-admin-i1v9.onrender.com",
             category: "Web and Mobile App",
             githubUrl: "https://github.com/kameyaw14/fps_admin"
         },
@@ -63,16 +64,24 @@ const Projects = () => {
             title: "XFPS - Student access fee portal",
             description: "A web application to handle school fees payments in middle and primary schools.",
             img: fpss,
-            liveUrl: "https://fps-3jgp.onrender.com/login",
+            liveUrl: "https://fps-student.onrender.com",
             category: "Web and Mobile App",
             githubUrl: "https://github.com/kameyaw14/fps_student"
         },
         {
             title: "Blite PocketPilot",
-            description: "Track your income and expenses with PocketPilit.",
+            description: "Track your income and expenses with PocketPilot.",
             img: fin,
             liveUrl: "https://pocketpilot-siny.onrender.com",
             category: "Web and Mobile App",
+            githubUrl: "/code"
+        },
+         {
+            title: "Reliable deals",
+            description: "Buy your data bundles/checkers. You can register as agent, sell to your customers & earn money via your own store",
+            img: reliable,
+            liveUrl: "https://www.reliabledealsgh.com/",
+            category: "Web App",
             githubUrl: "/code"
         }
     ]
